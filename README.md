@@ -90,3 +90,12 @@ Semantic version numbers were assigned retrospectively to recovered Windows x64 
 | [1.2.0](https://github.com/Kryoni/Halo/releases/tag/v1.2.0) | HEIC and HEIF support |
 | [1.1.0](https://github.com/Kryoni/Halo/releases/tag/v1.1.0) | Radial format selection |
 | [1.0.0](https://github.com/Kryoni/Halo/releases/tag/v1.0.0) | Original image converter |
+
+
+## Radial menu preview
+
+<p align="center"><img src="Halo-preview.png" width="340" alt="Halo golden radial conversion menu"></p>
+
+## License and credits
+
+Halo is a personal, noncommercial portfolio project. Copyright © 2026 Ethan Eliasi. Third-party components have their own licenses. Cursor artwork credits, package information and available original license texts are provided in [Third-party notices](THIRD-PARTY-NOTICES.md) and [dependency license files](dependency-licenses.zip). Historical releases are development builds.
